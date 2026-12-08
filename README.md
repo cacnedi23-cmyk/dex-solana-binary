@@ -2,6 +2,7 @@
 
 For key terms (Geyser, Geyser gRPC, Yellowstone, Richat, AMM), see [Glossary](docs/glossary.md).
 
+
 # Overview
 
 Pallas is an OKX-built DEX aggregator client deployed on user infrastructure, providing on-chain AMM quoting and transaction building.
